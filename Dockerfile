@@ -1,4 +1,4 @@
-FROM alpine:latest
+FROM alpine:3.24.4
 LABEL maintainer="Ivan Buetler <ivan.buetler@hacking-lab.com>"
 
 # Adding s6-overlay

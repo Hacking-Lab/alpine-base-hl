@@ -9,8 +9,8 @@ Usage:
   ./update-s6-overlay.sh --legacy <version>
 
 Examples:
-  ./update-s6-overlay.sh 3.2.3.0
-  ./update-s6-overlay.sh --legacy 3.2.1.0
+  ./update-s6-overlay.sh 3.2.3.2
+  ./update-s6-overlay.sh --legacy 3.2.3.2
 EOF
 }
 

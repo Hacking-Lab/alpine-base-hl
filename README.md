@@ -3,7 +3,8 @@
 This is the Hacking-Lab multi-architecture CTF Alpine base image (amd64/arm64) 
 
 ## Specifications
-* with s6 startup handling (version v3.2.3.0)
+* based on Alpine 3.24.4
+* with s6 startup handling (version v3.2.3.2)
 * with dynamic user creation
 * with or without known passwords for root and non-root user
 * with `env` based dynamic ctf flag handling
@@ -38,8 +39,8 @@ Please use the env variables listed below.
 To update s6-overlay, run the updater script with the new upstream version. It downloads the release assets, recalculates SHA-256 checksums, and patches the Dockerfile.
 
 ```bash
-./update-s6-overlay.sh 3.2.3.0
-./update-s6-overlay.sh --legacy 3.2.1.0
+./update-s6-overlay.sh 3.2.3.2
+./update-s6-overlay.sh --legacy 3.2.3.2
 ```
 
 After updating, rebuild the image so Docker verifies the pinned checksums during the build.
